@@ -295,7 +295,7 @@ The view fits the chain until the operator drags it or turns the wheel. Up to si
 ## Graph
 
 ![The graph marks the maxima and minima of a standing wave, reads two probes a quarter wave apart and shades the area under the curve.](assets/img/graph.png)
-![Dynamic](assets/img/graph_dynamic.mp4)
+![Dynamic](assets/img/graph_dynamic.gif)
 
 A row is one line of text. What it is follows from its shape.
 
