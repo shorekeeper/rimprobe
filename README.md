@@ -1,8 +1,8 @@
-<h1 align="center">Rimprobe</h1>
-
 <p align="center">
-  <strong>Windows x64</strong>
+  <img src="assets/rimprobe.svg" alt="Rimprobe" width="860">
 </p>
+
+<h1 align="center">Rimprobe</h1>
 
 Rimprobe is a native Windows graphing calculator for complex quantities. A number is a complex value with a physical dimension and an uncertainty, held in coherent SI units. A dimension mismatch is therefore found where the operation happens, and reported with its column, rather than read off a wrong result.
 
