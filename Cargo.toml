@@ -1,0 +1,13 @@
+[package]
+name = "rimprobe"
+version = "0.2.0"
+edition = "2021"
+description = "Graphing calculator for complex data on a Win32 and Vulkan shell"
+license = "0BSD"
+publish = false
+
+[features]
+# Keeps the console window and the log written to it in a release build.
+console = []
+
+[dependencies]
