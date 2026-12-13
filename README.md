@@ -436,3 +436,7 @@ Recursion is bounded twice: every call of a session function spends one evaluati
 Embedded tests cover complex arithmetic and its branch cuts, dimensions, uncertainty propagation, the grammar, evaluation, the numerical methods, programs against the tree, import layouts, Touchstone parsing, comparison, curve tracing, relation surveys, special points, meshing, the thread pool, the INI model, text editing and the Vulkan ABI layouts. The tests create no window and no Vulkan device.
 
 The error estimates are those of the methods and err on the large side. Uncertainties are first order and uncorrelated. Receive behaviour of real measurement files beyond the stated layouts is untested.
+
+## License
+
+This software is released under the Zero-Clause BSD (0BSD) License. Refer to the LICENSE file for details.
